@@ -52,13 +52,8 @@ This repository currently holds the architecture and problem framing developed a
 - [ ] Simulated collapse-progression dataset for model validation
 
 ## Team CITADEL
-
-- [Add teammate names and roles here]
-
+Saravanan L. — Team Leader & Lead Coder
+Yeshwant S. — Presenter, Team Support & Idea Brainstormer
 ## Links
 
-- Portfolio: [q4xy7.vercel.app](https://q4xy7.vercel.app)
-
-## License
-
-MIT — see [LICENSE](LICENSE)
+- Portfolio: [q4xy7.vercel.app](https://q4xy7.vercel.app) [My-Portfolio]
